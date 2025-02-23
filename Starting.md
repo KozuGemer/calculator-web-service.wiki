@@ -8,12 +8,12 @@ Before running the service, ensure you have the following installed:
 
 ### Windows
 
-1. Install Go from the [[official website](https://go.dev/dl/)](https://go.dev/dl/).
+1. Install Go from the [official website](https://go.dev/dl/).
 2. Install `jq` for JSON formatting:
-   - Use `winget install jqlang.jq` (Windows 10+ recommended) or download it manually from [[jq official site](https://stedolan.github.io/jq/download/)](https://stedolan.github.io/jq/download/).
+   - Use `winget install jqlang.jq` (Windows 10+ recommended) or download it manually from [jq official site](https://stedolan.github.io/jq/download/).
    - Add `jq.exe` to your `PATH` environment variable.
 3. Install Docker (optional but recommended):
-   - Download and install Docker Desktop from [[Docker's official site](https://www.docker.com/products/docker-desktop/)](https://www.docker.com/products/docker-desktop/).
+   - Download and install Docker Desktop from [Docker's official site](https://www.docker.com/products/docker-desktop/).
    - Ensure WSL 2 backend is enabled for Windows compatibility.
 
 ### Linux (Debian/Ubuntu)
@@ -55,7 +55,7 @@ This will start the service inside a Docker container and expose it on port 8080
 
 Download .exe file release this repository. 
 And just open, but when write **Server is running on :8080.** 
-Server run, and you log on site [localhost:8080](localhost:8080) open web-interface and to explorer to math.
+Server run, and you log on site [localhost:8080](http://localhost:8080) open web-interface and to explorer to math.
 
 ## Next Steps
 
