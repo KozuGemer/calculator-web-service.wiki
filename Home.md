@@ -1,3 +1,3 @@
 # This wiki create from Calculator Server
 
-For starting to \starting page.
+For starting to [[starting page.]]
