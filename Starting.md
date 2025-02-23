@@ -55,8 +55,8 @@ This will start the service inside a Docker container and expose it on port 8080
 
 Download .exe file release this repository. 
 And just open, but when write **Server is running on :8080.** 
-Server run, and you log on site [localhost:8080](localhost:8080) open web-interface and to explorer to math.
+Server run, and you log on site [[localhost](localhost:8080)] open web-interface and to explorer to math.
 
 ## Next Steps
 
-Once everything is installed, proceed to using the API or web interface. For details, visit the [[API Usage](https://github.com/KozuGemer/calculator-web-service/wiki/API-Usage)](https://github.com/KozuGemer/calculator-web-service/wiki/API-Usage) page.
+Once everything is installed, proceed to using the API or web interface. For details, visit the [[API Usage](https://github.com/KozuGemer/calculator-web-service/wiki/API-Usage)]] page.
