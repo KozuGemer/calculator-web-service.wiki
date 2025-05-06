@@ -67,9 +67,9 @@ Requred a cookies token.
     "expression": "6/2",
     "result": 3,
     "status": "done"
-}```
+}
+```
 
----
 
 ### 3. Get All Expressions
 
