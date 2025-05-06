@@ -45,8 +45,8 @@ The server will be available at `http://localhost:8080`.
 If you prefer to run the service in a container:
 
 ```sh
-docker build -t calculator-service .
-docker run -p 8080:8080 calculator-service
+docker load -i path/to/file/calculator-server2.0.tar
+docker run -p 8080:8080 calculator-server2.0
 ```
 
 This will start the service inside a Docker container and expose it on port 8080.
