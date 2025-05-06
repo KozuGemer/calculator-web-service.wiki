@@ -29,17 +29,16 @@ POST /api/v1/tasks
 **Curl Example:**
 
 ```sh
-curl -X POST http://localhost:8080/api/v1/tasks -H "Content-Type: application/json" -d "{\"expression\": \"2+2\"}"
+curl --location --request GET 'http://localhost:8080/api/v1/tasks' --header 'Content-Type: application/json' --header 'Cookie: token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NDY1NTA5NzcsImxvZ2luIjoibmV3dXNlcm5hbWU1In0.aV01FDxkWS2R8ymzwHTRxpWb2J4yGegR3Tt55O7tzrs' --data '{"expression": "6/2"}'
 ```
-
+Requred a cookies token.
 **Response:**
 
 ```json
 {
   "expression": "2+2",
-  "id": "task-992753",
-  "message": "Task has been created and is being processed",
-  "status": "201 - Accepted for Processing"
+  "id": "992753",
+  "status": "pending"
 }
 ```
 
@@ -50,89 +49,29 @@ curl -X POST http://localhost:8080/api/v1/tasks -H "Content-Type: application/js
 **Endpoint:**
 
 ```
-GET /api/v1/tasks/status?id=<task_id>
+GET /api/v1/tasks/complete?id=<task_id>
 ```
 
 **Curl Example:**
 
 ```sh
-curl -X GET "http://localhost:8080/api/v1/tasks/status?id=task-xxxxxx" | jq
+curl --location --request GET 'http://localhost:8080/api/v1/tasks/complete?id=706763' --header 'Content-Type: application/json' --header 'Cookie: token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NDY1NTA5NzcsImxvZ2luIjoibmV3dXNlcm5hbWU1In0.aV01FDxkWS2R8ymzwHTRxpWb2J4yGegR3Tt55O7tzrs' --data '{"expression": "6/2"}'
 ```
-
+Requred a cookies token.
 **Response:**
 
 ```json
 {
-  "id": "task-xxxxxx",
-  "expression": "2+2",
-  "result": 4,
-  "status": "done"
-}
-```
+    "id": xxxxxx,
+    "user_id": x,
+    "expression": "6/2",
+    "result": 3,
+    "status": "done"
+}```
 
 ---
 
-### 3. Get Next Task
-
-**Endpoint:**
-
-```
-GET /api/v1/tasks/next
-```
-
-**Curl Example:**
-
-```sh
-curl -X GET "http://localhost:8080/api/v1/tasks/status?id=task-xxxxxx"
-```
-
-**Response:**
-
-```json
-{
-  "id": "task-xxxxxx",
-  "expression": "5*3"
-}
-```
-
----
-
-### 4. Complete a Task
-
-**Endpoint:**
-
-```
-POST /api/v1/tasks/completetask
-```
-
-**Request Body (JSON):**
-
-```json
-{
-  "result": 15
-}
-```
-
-**Curl Example:**
-
-```sh
-curl -X POST -H "Content-Type: application/json" -d "{\"result\": 42.5}" http://localhost:8080/api/v1/tasks/completetask?id=task-xxxxxx
-```
-
-**Response:**
-
-```json
-{
-  "expression": "2+2",
-  "id": "task-xxxxxx",
-  "result": 4,
-  "status": "200 - Task Already Completed"
-}
-```
-
----
-
-### 5. Get All Expressions
+### 3. Get All Expressions
 
 **Endpoint:**
 
@@ -142,29 +81,29 @@ GET /api/v1/expressions
 
 **Curl Example:**
 
-```sh
-curl -X GET "http://localhost:8080/api/v1/expressions" | jq
+```cmd
+curl --location 'http://localhost:8080/api/v1/expressions' --header 'Cookie: token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NDY1NTA5NzcsImxvZ2luIjoibmV3dXNlcm5hbWU1In0.aV01FDxkWS2R8ymzwHTRxpWb2J4yGegR3Tt55O7tzrs' | jq
 ```
-
+Requred a cookies token.
 **Response:**
 
 ```json
-{
-  "expressions": [
+[
     {
-      "id": "task-xxxxxx",
-      "expression": "2+3",
-      "result": 5,
-      "status": "done"
+        "id": xxxxxx,
+        "user_id": x,
+        "expression": "6/2",
+        "result": 3,
+        "status": "done"
     },
     {
-      "id": "task-xxxxxx",
-      "expression": "2+2",
-      "result": 4,
-      "status": "done"
+        "id": xxxxxx,
+        "user_id": x,
+        "expression": "4/2",
+        "result": 2,
+        "status": "done"
     }
-  ]
-}
+]
 ```
 
 ---
