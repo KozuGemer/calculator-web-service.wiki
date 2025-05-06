@@ -32,6 +32,7 @@ POST /api/v1/tasks
 curl --location --request GET 'http://localhost:8080/api/v1/tasks' --header 'Content-Type: application/json' --header 'Cookie: token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NDY1NTA5NzcsImxvZ2luIjoibmV3dXNlcm5hbWU1In0.aV01FDxkWS2R8ymzwHTRxpWb2J4yGegR3Tt55O7tzrs' --data '{"expression": "6/2"}'
 ```
 Requred a cookies token.
+
 **Response:**
 
 ```json
@@ -58,6 +59,7 @@ GET /api/v1/tasks/complete?id=<task_id>
 curl --location --request GET 'http://localhost:8080/api/v1/tasks/complete?id=706763' --header 'Content-Type: application/json' --header 'Cookie: token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NDY1NTA5NzcsImxvZ2luIjoibmV3dXNlcm5hbWU1In0.aV01FDxkWS2R8ymzwHTRxpWb2J4yGegR3Tt55O7tzrs' --data '{"expression": "6/2"}'
 ```
 Requred a cookies token.
+
 **Response:**
 
 ```json
@@ -85,6 +87,7 @@ GET /api/v1/expressions
 curl --location 'http://localhost:8080/api/v1/expressions' --header 'Cookie: token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NDY1NTA5NzcsImxvZ2luIjoibmV3dXNlcm5hbWU1In0.aV01FDxkWS2R8ymzwHTRxpWb2J4yGegR3Tt55O7tzrs' | jq
 ```
 Requred a cookies token.
+
 **Response:**
 
 ```json
