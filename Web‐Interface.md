@@ -24,11 +24,31 @@ You should see the main interface of the calculator service.
 
 ### 2. View All Expressions
 
-- To see a list of all processed expressions and their results, visit:
-  ```
-  http://localhost:8080/api/v1/expressions
-  ```
+- To see a list of all processed expressions and their results, need:
+Click on button Comp.Tasks(On Russian) and you see and every task.
 
 ---
+### 3. Log In
 
+Did enter on site, you see form to login in calculator. 
+Enter your credentials and click button Login (Written on Russian). 
+And Exploring your this calculator.
+
+---
+### 4. Regestration
+
+Did enter on site, you see form to login in calculator. 
+Press button from registration on site, later your see form registration enter your username, 
+password and confrim your password, and click button registration. 
+Your redirect and login form enter your credentials and press button login and your redirect on calculator. 
+Exploring your this calculator.
+
+---
+### 5. Log out
+
+On calculator page you have button Log Out(written on russian).
+
+Press this button you exit calculator redirect on login page.
+
+---
 For more details on API usage, visit the [[API Usage]] page.
