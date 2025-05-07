@@ -44,6 +44,8 @@ The server will be available at `http://localhost:8080`.
 
 If you prefer to run the service in a container:
 
+Requried download .tar archive for platform Docker.
+
 ```sh
 docker load -i path/to/file/calculator-server2.0.tar
 docker run -p 8080:8080 calculator-server2.0
@@ -53,7 +55,7 @@ This will start the service inside a Docker container and expose it on port 8080
 
 ## Open the .exe file(only Windows)
 
-Download .zip achive release this repository, and extating to any folder.
+Download .zip archive release this repository, and extating to any folder.
 And just open, but when write **Server is running on :8080.** 
 Server run, and you log on site [localhost:8080](http://localhost:8080) open web-interface and to explorer to math.
 
